@@ -84,8 +84,16 @@ Quatro decisões técnicas:
 3. **Resposta com formato fixo:** o prompt pede um JSON com campos definidos, que o app decodifica direto em modelos `Codable`.
 4. **Uma etapa por vez:** o `ScanPipelineViewModel` valida a imagem, extrai a tabela, monta o prompt, chama a IA e decodifica a resposta. Cada etapa tem um erro próprio, com mensagem clara na tela.
 
-<a id="equipe"></a>
 <img src=".github/assets/div-05.svg" width="100%" alt="Divisor da seção 05">
+
+## Em números
+
+| 3 vereditos | 5 fases no guia | 4 semanas |
+|:---:|:---:|:---:|
+| <sub>Pode!, Evitável e Não pode!</sub> | <sub>da amamentação exclusiva até os 2 anos</sub> | <sub>da ideia à versão publicada</sub> |
+
+<a id="equipe"></a>
+<img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
 
 ## Equipe
 
@@ -115,7 +123,7 @@ Perguntas frequentes e política de privacidade estão no repositório [Pode-Com
 </details>
 
 <a id="contato"></a>
-<img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
+<img src=".github/assets/div-07.svg" width="100%" alt="Divisor da seção 07">
 
 ## Contato
 
