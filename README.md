@@ -93,16 +93,13 @@ Quatro decisões técnicas:
 | <sub>Pode!, Evitável e Não pode!</sub> | <sub>da amamentação exclusiva até os 2 anos</sub> | <sub>da ideia à versão publicada</sub> |
 
 <a id="equipe"></a>
-<img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
 
-## Equipe
+### Equipe
 
 - [**Gabriel Gardini**](https://github.com/GabrielGardini)
 - [**Marlon Ribas**](https://github.com/marlonribasoficial)
 
 Criado no desafio de inovação socioambiental da **Apple Developer Academy**, em abril de 2026, e disponível na App Store desde maio de 2026.
-
-<!-- TODO: confirmar se mais alguém participou do projeto (design, pesquisa, mentoria) para creditar aqui. -->
 
 Perguntas frequentes e política de privacidade estão no repositório [Pode-Comer-Info](https://github.com/marlonribasoficial/Pode-Comer-Info/blob/main/README.md).
 
@@ -123,7 +120,7 @@ Perguntas frequentes e política de privacidade estão no repositório [Pode-Com
 </details>
 
 <a id="contato"></a>
-<img src=".github/assets/div-07.svg" width="100%" alt="Divisor da seção 07">
+<img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
 
 ## Contato
 
