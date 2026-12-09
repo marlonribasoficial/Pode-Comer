@@ -47,20 +47,20 @@ O app também traz um guia da introdução alimentar, com o que oferecer em cada
   <img src=".github/assets/tela-evitavel.svg" width="32%" alt="Análise para Beatriz, de 5 anos: Evitável, consumo ocasional, com justificativas e alternativas como banana, maçã e mamão">
 </p>
 
-**Scan.** Você fotografa a tabela nutricional e escreve em poucas palavras o que é o alimento.
+**Scan:** você fotografa a tabela nutricional e escreve em poucas palavras o que é o alimento.
 
-**Crianças.** Cada criança tem um perfil com nome e data de nascimento. A idade em meses entra em toda análise.
+**Crianças:** cada criança tem um perfil com nome e data de nascimento. A idade em meses entra em toda análise.
 
-**Guia.** Uma linha do tempo da alimentação complementar, fase por fase, que destaca a fase atual da criança.
+**Guia:** uma linha do tempo da alimentação complementar, fase por fase, que destaca a fase atual da criança.
 
-**Análise.** O alimento recebe uma nota de 0 a 100 e um resumo. Embaixo, cada criança recebe o próprio veredito. A mesma barra de chocolate é **Não pode!** para um bebê de 7 meses e **Evitável** para uma criança de 5 anos.
+**Análise:** o alimento recebe uma nota de 0 a 100 e um resumo. Embaixo, cada criança recebe o próprio veredito. A mesma barra de chocolate é **Não pode!** para um bebê de 7 meses e **Evitável** para uma criança de 5 anos.
 
 <a id="o-que-eu-fiz"></a>
 <img src=".github/assets/div-03.svg" width="100%" alt="Divisor da seção 03">
 
 ## O que eu fiz
 
-Fiz o Pode Comer? em dupla com o Gabriel Gardini. A minha parte:
+No Pode Comer?, fiquei com estas partes:
 
 <p align="center">
   <img src=".github/assets/papel.svg" width="100%" alt="Quatro cartões. Câmera e leitura: a câmera e a leitura da tabela nutricional pelo Vision. Crianças: os perfis em SwiftData, com cadastro, edição e exclusão. Análise: o prompt e a ligação do scan até o resultado na tela. Interface: a UI das telas, com ajustes no guia e no onboarding. Embaixo, um botão azul: e a estrutura do projeto em MVVM.">
