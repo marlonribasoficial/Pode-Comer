@@ -101,8 +101,6 @@ Quatro decisões técnicas:
 
 Criado no desafio de inovação socioambiental da **Apple Developer Academy**, em abril de 2026, e disponível na App Store desde maio de 2026.
 
-Perguntas frequentes e política de privacidade estão no repositório [Pode-Comer-Info](https://github.com/marlonribasoficial/Pode-Comer-Info/blob/main/README.md).
-
 <details>
 <summary><b>Stack completa</b></summary>
 <br>
@@ -123,6 +121,8 @@ Perguntas frequentes e política de privacidade estão no repositório [Pode-Com
 <img src=".github/assets/div-06.svg" width="100%" alt="Divisor da seção 06">
 
 ## Contato
+
+Perguntas frequentes e política de privacidade estão no repositório [Pode-Comer-Info](https://github.com/marlonribasoficial/Pode-Comer-Info/blob/main/README.md).
 
 Quer conversar sobre o Pode Comer?, sobre Vision ou sobre um projeto seu? Me encontre aqui:
 
